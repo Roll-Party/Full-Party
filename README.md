@@ -37,7 +37,7 @@ O repositório antigo ficava em `C:\Users\HOME\OneDrive\Desktop\Full-Party`, ou 
 
 Se recuperar, copie a pasta para `C:\Users\rafae\Desktop\projects\Full-Party`, rode `git status`, faça push da branch `setup/scaffold` e pule para a seção 6 (Etapa 2). O resto deste arquivo continua valendo como especificação.
 
-O que **não** se perdeu, porque está na nuvem: o projeto do Neon (banco Postgres 18 em São Paulo), o repositório `RafaelRaios/Full-Party` no GitHub (só com o commit inicial) e as conversas do projeto "Startup" no claude.ai.
+O que **não** se perdeu, porque está na nuvem: o projeto do Neon (banco Postgres 18 em São Paulo), o repositório `Roll-Party/Full-Party` no GitHub (só com o commit inicial) e as conversas do projeto "Startup" no claude.ai.
 
 ---
 
@@ -72,7 +72,7 @@ Web app (sem app nativo) que combate a solidão juntando pessoas de 20 a 35 anos
 | Esquema do banco (26 tabelas, 3 visões) | Anexo B deste arquivo | Desenhado e testado em Postgres 16 em 13/11; o CI vai confirmar no 18 |
 | Guia do agente (CLAUDE.md) | Anexo A deste arquivo | Reconstruído com as correções de 14/11 |
 | Projeto Neon "Full Party" | Console do Neon | Postgres 18, AWS São Paulo (`sa-east-1`), Better Auth desligado. Esquema ainda **não** aplicado |
-| Repositório GitHub | `RafaelRaios/Full-Party` | Só o commit inicial em `main` |
+| Repositório GitHub | `Roll-Party/Full-Party` | Só o commit inicial em `main` |
 
 ### Feito e perdido (7 commits na branch `setup/scaffold`, nunca enviados)
 - **Web:** Vite + React + TS, i18n pt-BR/en-US, página inicial mobile mostrando o status da API (`/healthz`), 4 testes.
@@ -174,7 +174,7 @@ Objetivo: app no ar sem custo, para portfólio e para mostrar ao sócio. Nada de
 | 3 | `gh auth login`; environment `production` no GitHub | GitHub | Rafael |
 | 4 | URL pooled da produção → Secret Manager `database-url`; URL direta → secret `DATABASE_URL_UNPOOLED` no GitHub | Neon → Google / GitHub | Rafael |
 | 5 | Projeto Google Cloud, faturamento e alerta de US$ 1; rodar `scripts/gcp-bootstrap.ps1` (escrito pelo agente, revisado por você) | Google Cloud | Agente escreve, Rafael roda |
-| 6 | Variáveis no GitHub: `GCP_PROJECT_ID`, `GCP_REGION`, `GCP_ARTIFACT_REPO`; secrets: `GCP_SERVICE_ACCOUNT`, `GCP_WORKLOAD_IDENTITY_PROVIDER` (restrito a `RafaelRaios/Full-Party` e ao environment `production`) | GitHub | Rafael |
+| 6 | Variáveis no GitHub: `GCP_PROJECT_ID`, `GCP_REGION`, `GCP_ARTIFACT_REPO`; secrets: `GCP_SERVICE_ACCOUNT`, `GCP_WORKLOAD_IDENTITY_PROVIDER` (restrito a `Roll-Party/Full-Party` e ao environment `production`) | GitHub | Rafael |
 | 7 | Fechar o nome (seção 1) e comprar o domínio | Cloudflare Registrar | Rafael |
 | 8 | Resend: verificar o domínio (DNS na Cloudflare), chave só de envio → Secret Manager `email-api-key` | Resend / Google | Rafael |
 | 9 | Worker na Cloudflare (já existe); se usar o deploy-web, token só com "Workers Scripts: Edit", `CLOUDFLARE_ACCOUNT_ID` e `CLOUDFLARE_API_TOKEN` no GitHub; `API_ORIGIN` como variável do Worker | Cloudflare / GitHub | Rafael |

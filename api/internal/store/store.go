@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/store/db"
+	"github.com/Roll-Party/Full-Party/api/internal/store/db"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

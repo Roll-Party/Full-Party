@@ -10,9 +10,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/config"
-	"github.com/RafaelRaios/Full-Party/api/internal/httpapi"
-	"github.com/RafaelRaios/Full-Party/api/internal/store"
+	"github.com/Roll-Party/Full-Party/api/internal/config"
+	"github.com/Roll-Party/Full-Party/api/internal/httpapi"
+	"github.com/Roll-Party/Full-Party/api/internal/store"
 	"github.com/joho/godotenv"
 )
 

@@ -6,8 +6,8 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/store/db"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/store/db"
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgtype"

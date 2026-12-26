@@ -7,8 +7,8 @@ import (
 	"slices"
 	"testing"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/httpapi"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/httpapi"
 )
 
 func TestListCities(t *testing.T) {

@@ -10,9 +10,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/config"
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/httpapi"
+	"github.com/Roll-Party/Full-Party/api/internal/config"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/httpapi"
 )
 
 const webOrigin = "http://127.0.0.1:5173"

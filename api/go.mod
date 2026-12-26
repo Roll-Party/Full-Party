@@ -1,4 +1,4 @@
-module github.com/RafaelRaios/Full-Party/api
+module github.com/Roll-Party/Full-Party/api
 
 go 1.27.4
 
