@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/testdb"
+	"github.com/Roll-Party/Full-Party/api/internal/testdb"
 )
 
 func TestSchema(t *testing.T) {

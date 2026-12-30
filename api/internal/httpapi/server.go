@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/config"
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/config"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
 )
 
 // Repository is what the handlers need from the database. The store package

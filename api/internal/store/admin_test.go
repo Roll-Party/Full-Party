@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/store"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/store"
 )
 
 // adminCity is a planned city, so these tests do not touch São Paulo data.

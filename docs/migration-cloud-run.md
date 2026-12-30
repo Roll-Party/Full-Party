@@ -52,7 +52,7 @@ Por isso a troca é **sem downtime e com volta imediata**: as duas APIs podem ro
    - `database-url`: URL **pooled** do Neon `main` (a mesma do Render).
    - `admin-token`: um token **novo** (32+ caracteres; o comando está em `api/.env.example`).
    - `email-api-key`: chave do Resend só de envio (se for `production`).
-3. Criar a service account de deploy e o **Workload Identity Federation** do GitHub, restrito a `RafaelRaios/Full-Party` e ao environment `production`. Papéis: `roles/run.admin`, `roles/artifactregistry.writer`, `roles/iam.serviceAccountUser`. A conta de serviço que roda o Cloud Run precisa de `roles/secretmanager.secretAccessor`.
+3. Criar a service account de deploy e o **Workload Identity Federation** do GitHub, restrito a `Roll-Party/Full-Party` e ao environment `production`. Papéis: `roles/run.admin`, `roles/artifactregistry.writer`, `roles/iam.serviceAccountUser`. A conta de serviço que roda o Cloud Run precisa de `roles/secretmanager.secretAccessor`.
    - **Falta escrever**: esta parte ainda não está no `gcp-bootstrap.ps1`. Pedir ao agente para acrescentar antes da migração.
 
 ### 2. GitHub (environment `production`)

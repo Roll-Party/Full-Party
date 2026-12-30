@@ -7,8 +7,8 @@ import (
 	"sort"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/store"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/store"
 	"github.com/google/uuid"
 )
 

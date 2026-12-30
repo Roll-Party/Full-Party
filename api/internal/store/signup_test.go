@@ -8,9 +8,9 @@ import (
 	"testing"
 	"time"
 
-	"github.com/RafaelRaios/Full-Party/api/internal/domain"
-	"github.com/RafaelRaios/Full-Party/api/internal/store"
-	"github.com/RafaelRaios/Full-Party/api/internal/testdb"
+	"github.com/Roll-Party/Full-Party/api/internal/domain"
+	"github.com/Roll-Party/Full-Party/api/internal/store"
+	"github.com/Roll-Party/Full-Party/api/internal/testdb"
 )
 
 func open(t *testing.T) *store.Store {
