@@ -10,7 +10,7 @@ Em uma frase: a pessoa se cadastra, nós formamos o grupo, escolhemos um lugar p
 
 O resumo completo do produto, das decisões e das regras está no [`CLAUDE.md`](../CLAUDE.md). **Leia-o inteiro antes de mexer em qualquer coisa**: ele diz o que não se muda sem perguntar ao dono.
 
-A primeira cidade ainda está sendo decidida entre os sócios. O `CLAUDE.md` cita São Paulo, e Recife está em avaliação. Não presuma; pergunte.
+A primeira cidade é **Recife** (decidido em 30/12/2026). São Paulo, Belo Horizonte e Rio de Janeiro ficam para depois.
 
 ## O que já existe
 
@@ -19,7 +19,7 @@ A primeira cidade ainda está sendo decidida entre os sócios. O `CLAUDE.md` cit
 - Painel de administração básico.
 - Site no Cloudflare e API no Render, ambos **provisórios**. A hospedagem definitiva vai para a AWS (proposta em revisão no PR #11, ainda não aplicada).
 
-O que **não** existe ainda: login (link mágico e "Continuar com Google"), pagamento, formação de grupos, a tela de revelação do encontro.
+O que **não** existe ainda: Recife como cidade no banco e no app (hoje só há as cidades antigas), login (link mágico e "Continuar com Google"), pagamento, formação de grupos, a tela de revelação do encontro.
 
 ## Como começar
 
@@ -44,8 +44,9 @@ O que **não** existe ainda: login (link mágico e "Continuar com Google"), paga
 ## Por onde começar (primeiras tarefas)
 
 1. **Mapear o projeto.** Leia o código com o prompt abaixo e devolva ao dono um resumo curto, com as dúvidas que sobraram.
-2. **Login sem senha**, por link mágico e por Google. Peça ao dono o escopo antes de começar, porque ele depende de contas e segredos que só o dono configura.
-3. **Verificação de identidade.** É decisão em aberto, não tarefa de código ainda. O Google não comprova idade, e documento de identidade é dado sensível pela LGPD. Antes de implementar, levante opções e riscos e traga para conversa.
+2. **Adicionar Recife como cidade**, com fuso `America/Recife`, moeda BRL e idioma pt-BR. No banco, só com uma migração **nova**; no app, pelo i18n. Confira antes com o dono se a cidade entra como ativa ou como lista de espera.
+3. **Login sem senha**, por link mágico e por Google. Peça ao dono o escopo antes de começar, porque ele depende de contas e segredos que só o dono configura.
+4. **Verificação de identidade.** É decisão em aberto, não tarefa de código ainda. O Google não comprova idade, e documento de identidade é dado sensível pela LGPD. Antes de implementar, levante opções e riscos e traga para conversa.
 
 Também há trabalho **fora do código**, como a pesquisa de lugares para os encontros. Ele é combinado direto com o dono e acompanhado fora deste repositório.
 

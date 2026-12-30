@@ -22,7 +22,7 @@ Full Party é um **web app** (sem app nativo) que combate a solidão juntando pe
 - Cada cidade tem **um horário fixo por semana**.
 - Cobrança: encontro avulso, pacote de créditos ou assinatura (créditos valem em qualquer atividade, estilo ClassPass). Só o **primeiro encontro de teste (turma zero) é grátis**.
 - **Revelação paga** (decidido em 14/12/2026, como a Timeleft): cadastro e perfil inicial são grátis. Quando o grupo é formado, a pessoa vê dia, hora, bairro e o que o grupo tem em comum; local exato e quem vai só aparecem depois de finalizar a conta e pagar (avulso, crédito ou assinatura). Assim, contas novas não ganham nada de graça. Não existe "primeiro encontro grátis por pessoa"; a exceção continua sendo só a turma zero.
-- Validação primeiro em **São Paulo**; depois **Belo Horizonte** e **Rio de Janeiro** (todas BRL, pt-BR). Cidade `planned` aceita cadastro como lista de espera. **Santa Monica, CA** (USD, en-US) está `paused` até haver caixa; o en-US continua no i18n.
+- Validação primeiro no **Recife** (decidido em 30/12/2026); São Paulo, **Belo Horizonte** e **Rio de Janeiro** ficam para depois (todas BRL, pt-BR). Cidade `planned` aceita cadastro como lista de espera. **Santa Monica, CA** (USD, en-US) está `paused` até haver caixa; o en-US continua no i18n.
 - **Métrica principal: taxa de rebooking**: quem foi a um encontro reserva outro em até 30 dias (view `v_rebooking`).
 - O projeto também é portfólio de engenharia: código limpo, testes, README e CI importam.
 - Custo: tudo em planos gratuitos, para baixo volume. O único gasto previsto é o domínio (cerca de US$ 10/ano, a confirmar).
